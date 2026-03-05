@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas de titulos y textos</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Etiquetas Base de HTML</h1>
+
+  <nav class="menu">
+    <a href="index.html">Etiquetas de estructura</a>
+    <a href="organizacionyDiseno.html">Etiquetas de organización y diseño</a>
+    <a href="multimedia.html">Etiquetas de multimedia</a>
+    <a href="enlace.html">Etiquetas de enlaces</a>
+    <a href="listas.html">Etiquetas de listas</a>
+    <a href="tablas.html">Etiquetas de tablas</a>
+    <a href="formularios.html">Etiquetas de formularios</a>
+    <a href="estilosyEnlacesExternos.html">Etiquetas de estilos y enlaces externos</a>
+    <a href="avanzadas.html">Etiquetas avanzadas</a>
+  </nav>
+</header>
+
+
+    
+<section id="titulos_y_textos">
+    <h2 class="centrado">Etiquetas de texto</h2>
+    
+    <div class="contenedor-ejemplos">
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;h1&gt; a &lt;h6&gt;</h3>
+                <p>sirven para hacer titulos de diferentes niveles, del más al menos importante.</p>
+                <pre><code class="language-html">
+&lt;h1&gt;Primer nivel&lt;/h1&gt;    
+&lt;h2&gt;Segundo nivel&lt;/h2&gt;   
+&lt;h3&gt;Tercer nivel&lt;/h3&gt;    
+&lt;h4&gt;Cuarto nivel&lt;/h4&gt;   
+&lt;h5&gt;Quinto nivel&lt;/h5&gt;    
+&lt;h6&gt;Sexto nivel&lt;/h6&gt;   
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<h1>Primer nivel</h1>
+<h2>Segundo nivel</h2>
+<h3>Tercer nivel</h3>
+<h4>Cuarto nivel</h4>
+<h5>Quinto nivel</h5>
+<h6>Sexto nivel</h6>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;p&gt;</h3>
+                <p>Sirve para poder escribir parrafos en la página.</p>
+                <pre><code class="language-html">
+&lt;p&gt;Hola a todos, 
+esta es una 
+demostración 
+de un párrafo.&lt;/p&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Hola a todos, esta es una demostración de un párrafo.</p>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;br&gt;</h3>
+                <p>Sirve para poder realizar saltos de linea sin comenzar un nuevo párrafo.</p>
+                <pre><code class="language-html">
+&lt;p&gt;Hola a todos&lt;br&gt; 
+Esta es una demostración de la etiqueta &lt;br&gt;.&lt;br&gt;
+Una linea aparece debajo de la otra.&lt;/p&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Hola a todos<br> Esta es una demostración de la etiqueta &lt;br&gt;.<br> Una linea aparece debajo de la otra.</p>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;strong&gt;</h3>
+                <p>Sirve para marcar un texto como importante y lo marca con negrita.</p>
+                <pre><code class="language-html">
+&lt;p&gt;Hola a todos,
+esta es una demostración de la etiqueta &lt;strong&gt;.
+&lt;strong&gt;Este texto es marcado con negrita.&lt;strong&gt;&lt;/p&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Hola a todos esta es una demostración de la etiqueta &lt;strong&gt;. 
+<strong> Este texto es marcado con negrita.</strong></p>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;em&gt;</h3>
+                <p>Sirve para enfatizar un texto y lo muestra en cursiva.</p>
+                <pre><code class="language-html">
+&lt;p&gt;Hola a todos,
+esta es una demostración de la etiqueta &lt;em&gt;.
+&lt;em&gt;Este texto está en cursiva.&lt;/em&gt;&lt;/p&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Hola a todos esta es una demostración de la etiqueta &lt;em&gt;. 
+<em> Este texto está en cursiva.</em></p>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;small&gt;</h3>
+                <p>Sirve para mostrar texto con un tamaño más pequeño.</p>
+                <pre><code class="language-html">
+<p>Texto normal</p>
+&lt;small&gt;Texto pequeño&lt;/small&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Texto normal</p>
+<small>Texto pequeño</small>
+        </div>
+    </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;mark&gt;</h3>
+                <p>Resalta una parte del texto como si estuviera subrayado con marcador.</p>
+                <pre><code class="language-html">
+<p>Este es un &lt;mark&gt;texto resaltado&lt;/mark&gt;</p>
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Este es un <mark>texto resaltado</mark></p>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;blockquote&gt;</h3>
+                <p>Se utiliza para mostrar citas largas.</p>
+                <pre><code class="language-html">
+&lt;blockquote&gt;
+<p>Dale un pez a un hombre y comerá por un día. Dale a tu cuerpo alegría macarena y verás que tu cuerpo es pa' darle alegría y cosa buena.</p>
+&lt;/blockquote&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<blockquote>
+<p>Dale un pez a un hombre y comerá por un día. Dale a tu cuerpo alegría macarena y verás que tu cuerpo es pa' darle alegría y cosa buena.</p>
+</blockquote>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;span&gt;</h3>
+                <p>Sirve para aplicar estilos a una parte específica de un texto.</p>
+                <pre><code class="language-html">
+&lt;p&gt;Este es un &lt;span style="color:red"&gt;texto en rojo&lt;/span&gt;&lt;/p&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<p>Este es un <span style="color:red">texto en rojo</span></p>
+            </div>
+        </div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

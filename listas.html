@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+    
+<header>
+  <h1>Etiquetas Base de HTML</h1>
+
+  <nav class="menu">
+    <a href="index.html">Etiquetas de estructura</a>
+    <a href="titulosytextos.html">Etiquetas de titulos y textos</a>
+    <a href="organizacionyDiseno.html">Etiquetas de organización y diseño</a>
+    <a href="multimedia.html">Etiquetas de multimedia</a>
+    <a href="enlace.html">Etiquetas de enlaces</a>
+    <a href="tablas.html">Etiquetas de tablas</a>
+    <a href="formularios.html">Etiquetas de formularios</a>
+    <a href="estilosyEnlacesExternos.html">Etiquetas de estilos y enlaces externos</a>
+    <a href="avanzadas.html">Etiquetas avanzadas</a>
+  </nav>
+</header>
+
+<section id="listas">
+    <h2 class="centrado">Etiquetas de listas</h2>
+    <div class="contenedor-ejemplos">
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;ul&gt; y &lt;li&gt;</h3>
+                <p>Lista sin orden.</p>
+                <pre><code class="language-html">
+&lt;ul&gt;
+  &lt;li&gt;Manzana&lt;/li&gt;
+  &lt;li&gt;Banana&lt;/li&gt;
+  &lt;li&gt;Uva&lt;/li&gt;
+&lt;/ul&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<ul>
+<li>Manzana</li>
+<li>Banana</li>
+<li>Uva</li>
+</ul>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;ol&gt; y &lt;li&gt;</h3>
+                <p>Lista ordenada.</p>
+                <pre><code class="language-html">
+&lt;ol&gt;
+  &lt;li&gt;Paso uno&lt;/li&gt;
+  &lt;li&gt;Paso dos&lt;/li&gt;
+  &lt;li&gt;Paso tres&lt;/li&gt;
+&lt;/ol&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<ol>
+<li>Paso uno</li>
+<li>Paso dos</li>
+<li>Paso tres</li>
+</ol>
+            </div>
+        </div>
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+            <h3>&lt;dl&gt;, &lt;dt&gt; y &lt;dd&gt;</h3>
+                <p>Lista de definiciones.</p>
+                <pre><code class="language-html">
+&lt;dl&gt;
+  &lt;dt&gt;HTML&lt;/dt&gt;
+  &lt;dd&gt;Lenguaje de marcado para páginas web&lt;/dd&gt;
+&lt;/dl&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<dl>
+<dt>HTML</dt>
+<dd>Lenguaje de marcado para páginas web</dd>
+</dl>
+            </div>
+        </div>
+
+  </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

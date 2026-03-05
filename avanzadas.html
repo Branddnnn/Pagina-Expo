@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Etiquetas Base de HTML</h1>
+
+  <nav class="menu">
+    <a href="index.html">Etiquetas de estructura</a>
+    <a href="titulosytextos.html">Etiquetas de titulos y textos</a>
+    <a href="organizacionyDiseno.html">Etiquetas de organización y diseño</a>
+    <a href="multimedia.html">Etiquetas de multimedia</a>
+    <a href="enlace.html">Etiquetas de enlaces</a>
+    <a href="listas.html">Etiquetas de listas</a>
+    <a href="tablas.html">Etiquetas de tablas</a>
+    <a href="formularios.html">Etiquetas de formularios</a>
+    <a href="estilosyEnlacesExternos.html">Etiquetas de estilos y enlaces externos</a>
+  </nav>
+</header>
+
+<section id="avanzadas">
+    <h2 class="centrado">Etiquetas avanzadas</h2>
+    <div class="contenedor-ejemplos">
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;main&gt;</h3>
+                <p>Contiene el contenido principal del sitio.</p>
+                <pre><code class="language-html">
+&lt;main&gt;
+  Contenido principal
+&lt;/main&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<main>Contenido principal</main>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;details&gt; y &lt;summary&gt;</h3>
+                <p>Crean secciones desplegables.</p>
+                <pre><code class="language-html">
+&lt;details&gt;
+  &lt;summary&gt;Ver más&lt;/summary&gt;
+  Información oculta
+&lt;/details&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<details>
+<summary>Ver más</summary>
+Información oculta
+</details>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;progress&gt;</h3>
+                <p>Muestra una barra de progreso.</p>
+                <pre><code class="language-html">
+&lt;progress value="60" max="100"&gt;&lt;/progress&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<progress value="60" max="100"></progress>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;time&gt;</h3>
+                <p>Representa fechas o horas.</p>
+                <pre><code class="language-html">
+&lt;time datetime="2026-03-05"&gt;5 de marzo&lt;/time&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<time datetime="2026-03-05">5 de marzo</time>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;output&gt;</h3>
+                <p>Muestra el resultado de un cálculo.</p>
+                <pre><code class="language-html">
+&lt;form&gt;
+  5 + 5 =
+  &lt;output&gt;10&lt;/output&gt;
+&lt;/form&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<form>
+5 + 5 = <output>10</output>
+</form>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

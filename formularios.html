@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Etiquetas Base de HTML</h1>
+
+  <nav class="menu">
+    <a href="index.html">Etiquetas de estructura</a>
+    <a href="titulosytextos.html">Etiquetas de titulos y textos</a>
+    <a href="organizacionyDiseno.html">Etiquetas de organización y diseño</a>
+    <a href="multimedia.html">Etiquetas de multimedia</a>
+    <a href="enlace.html">Etiquetas de enlaces</a>
+    <a href="listas.html">Etiquetas de listas</a>
+    <a href="tablas.html">Etiquetas de tablas</a>
+    <a href="estilosyEnlacesExternos.html">Etiquetas de estilos y enlaces externos</a>
+    <a href="avanzadas.html">Etiquetas avanzadas</a>
+  </nav>
+</header>
+
+<section id="formularios">
+    <h2 class="centrado">Etiquetas de formularios</h2>
+    <div class="contenedor-ejemplos">
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;form&gt;, &lt;label&gt;, &lt;input&gt;</h3>
+                <p>Se usan para crear formularios donde el usuario introduce información.</p>
+                <pre><code class="language-html">
+&lt;form&gt;
+  &lt;label&gt;Nombre:&lt;/label&gt;
+  &lt;input type="text"&gt;
+&lt;/form&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<form>
+<label>Nombre:</label>
+<input type="text">
+</form>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;textarea&gt;</h3>
+                <p>Permite escribir texto largo.</p>
+                <pre><code class="language-html">
+&lt;textarea rows="3" cols="20"&gt;&lt;/textarea&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<textarea rows="3" cols="20"></textarea>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;select&gt; y &lt;option&gt;</h3>
+                <p>Crean listas desplegables.</p>
+                <pre><code class="language-html">
+&lt;select&gt;
+  &lt;option&gt;Rojo&lt;/option&gt;
+  &lt;option&gt;Azul&lt;/option&gt;
+  &lt;option&gt;Verde&lt;/option&gt;
+&lt;/select&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<select>
+<option>Rojo</option>
+<option>Azul</option>
+<option>Verde</option>
+</select>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;fieldset&gt; y &lt;legend&gt;</h3>
+                <p>Agrupan campos dentro de un formulario.</p>
+                <pre><code class="language-html">
+&lt;fieldset&gt;
+  &lt;legend&gt;Datos personales&lt;/legend&gt;
+  &lt;input type="text" placeholder="Nombre"&gt;
+&lt;/fieldset&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<fieldset>
+<legend>Datos personales</legend>
+<input type="text" placeholder="Nombre">
+</fieldset>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>

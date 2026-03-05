@@ -1,0 +1,157 @@
+.ejemplo{
+border:1px solid #ccc;
+padding:15px;
+max-width: 600px;
+background:#1e1e1e;
+color:#e6e6e6;
+padding:20px;
+border-radius:10px;
+margin:20px 0;
+font-family:Arial, sans-serif;
+box-shadow:0 4px 12px rgba(0,0,0,0.4);
+}
+
+.ejemplo-bloque{
+    background:#1e1e1e;
+    color:white;
+    border-radius:12px;
+    overflow: hidden;
+    padding:20px;
+    display:flex;
+    gap:30px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.4);
+    font-family:Arial, sans-serif;
+    border:1px solid #ccc;
+    flex-direction: column;
+}
+
+.ejemplo h1{
+font-size:28px;
+margin:-10px 0;
+}
+
+.ejemplo h2{
+font-size:24px;
+margin:-10px 0;
+}
+
+.ejemplo h3{
+font-size:20px;
+margin:-10px 0;
+}
+
+.ejemplo h4{
+    font-size: 16px;
+    margin: -10px 0;
+}
+
+.ejemplo h5{
+    font-size: 12px;
+    margin: -10px 0;
+}
+
+.ejemplo h6{
+    font-size: 8px;
+    margin: -10px 0;
+}
+
+.pre {
+    padding: 15px;
+    border-radius: 10px;
+    overflow: auto;
+}
+
+.codigo{
+padding:18px;
+border-bottom:1px solid #333;
+}
+
+.resultado{
+    width:90%;
+    background:#2a2a2a;
+    padding: 14px;
+    border-radius:6px;
+}
+
+.codigo pre{
+background:#0d1117;
+padding:15px;
+border-radius:6px;
+overflow:auto;
+}
+
+.codigo h3{
+margin-top:0;
+}
+
+.contenedor-ejemplos{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap:20px;
+}
+
+body {
+    background-color: #212038;
+    color: white;
+}
+
+header {
+    text-align: center;
+}
+
+h2.centrado {
+    text-align: center;
+    
+}
+
+.resultado{
+padding:18px;
+background:#161b22;
+}
+
+.resultado *{
+margin:5px 0;
+}
+
+.ejemplo-bloque:hover{
+transform:translateY(-3px);
+transition:0.2s;
+}
+
+.resultado img,
+.resultado video,
+.resultado table{
+max-width:100%;
+}
+
+.menu{
+  background:#1e1b3a;
+  padding:15px;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:12px;
+}
+
+.menu a{
+  text-decoration:none;
+  color:#c084fc;
+  background:#2a2550;
+  padding:8px 14px;
+  border-radius:8px;
+  font-family:Arial, sans-serif;
+  font-size:14px;
+  transition:0.25s;
+}
+
+.menu a:hover{
+  background:#7c3aed;
+  color:white;
+  transform:translateY(-2px);
+}
+
+video {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+}

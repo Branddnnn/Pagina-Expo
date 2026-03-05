@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etiquetas HTML</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/github-dark.min.css">
+</head>
+<body>
+
+<header>
+  <h1>Etiquetas Base de HTML</h1>
+
+  <nav class="menu">
+    <a href="index.html">Etiquetas de estructura</a>
+    <a href="titulosytextos.html">Etiquetas de titulos y textos</a>
+    <a href="organizacionyDiseno.html">Etiquetas de organización y diseño</a>
+    <a href="multimedia.html">Etiquetas de multimedia</a>
+    <a href="enlace.html">Etiquetas de enlaces</a>
+    <a href="listas.html">Etiquetas de listas</a>
+    <a href="formularios.html">Etiquetas de formularios</a>
+    <a href="estilosyEnlacesExternos.html">Etiquetas de estilos y enlaces externos</a>
+    <a href="avanzadas.html">Etiquetas avanzadas</a>
+  </nav>
+</header>
+    
+<section id="tablas">
+    <h2 class="centrado">Etiquetas de tablas</h2>
+    <div class="contenedor-ejemplos">
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;table&gt;, &lt;tr&gt;, &lt;td&gt;, &lt;th&gt;</h3>
+                <p>Sirven para crear tablas con filas y columnas.</p>
+                <pre><code class="language-html">
+&lt;table&gt;
+  &lt;tr&gt;
+    &lt;th&gt;Nombre&lt;/th&gt;
+    &lt;th&gt;Edad&lt;/th&gt;
+  &lt;/tr&gt;
+  &lt;tr&gt;
+    &lt;td&gt;Ana&lt;/td&gt;
+    &lt;td&gt;20&lt;/td&gt;
+  &lt;/tr&gt;
+&lt;/table&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<table border="1">
+<tr>
+<th>Nombre</th>
+<th>Edad</th>
+</tr>
+<tr>
+<td>Ana</td>
+<td>20</td>
+</tr>
+</table>
+            </div>
+        </div>
+
+
+        <div class="ejemplo-bloque">
+            <div class="codigo">
+                <h3>&lt;thead&gt;, &lt;tbody&gt;, &lt;tfoot&gt;</h3>
+                <p>Permiten organizar mejor una tabla en encabezado, cuerpo y pie.</p>
+                <pre><code class="language-html">
+&lt;table&gt;
+  &lt;thead&gt;
+    &lt;tr&gt;
+      &lt;th&gt;Producto&lt;/th&gt;
+      &lt;th&gt;Precio&lt;/th&gt;
+    &lt;/tr&gt;
+  &lt;/thead&gt;
+
+  &lt;tbody&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Pan&lt;/td&gt;
+      &lt;td&gt;$1&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tbody&gt;
+
+  &lt;tfoot&gt;
+    &lt;tr&gt;
+      &lt;td&gt;Total&lt;/td&gt;
+      &lt;td&gt;$1&lt;/td&gt;
+    &lt;/tr&gt;
+  &lt;/tfoot&gt;
+&lt;/table&gt;
+                </code></pre>
+            </div>
+
+            <div class="resultado">
+<table border="1">
+<thead>
+<tr>
+<th>Producto</th>
+<th>Precio</th>
+</tr>
+</thead>
+
+<tbody>
+<tr>
+<td>Pan</td>
+<td>$1</td>
+</tr>
+</tbody>
+
+<tfoot>
+<tr>
+<td>Total</td>
+<td>$1</td>
+</tr>
+</tfoot>
+</table>
+            </div>
+        </div>
+
+  </div>
+
+</section>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+<script>hljs.highlightAll();</script>
+</body>
+</html>
